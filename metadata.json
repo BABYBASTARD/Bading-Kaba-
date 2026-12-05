@@ -1,0 +1,6 @@
+{
+  "name": "Bading Kaba?",
+  "description": "A humorous Filipino party game styled as a Hollywood vanity mirror AI detector for entertainment only.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

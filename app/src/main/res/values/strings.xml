@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Bading Kaba?</string>
+    <string name="home_title">BADING KABA?</string>
+    <string name="home_subtitle">THE ULTIMATE AI BAKLA DETECTOR</string>
+    <string name="home_cta">START ANALYZING</string>
+    <string name="home_sub_cta">Discover your fabulous percentage!</string>
+    <string name="footer_credit">GAYLORD_SOFTWARE</string>
+
+    <string name="camera_headline">POSITION YOUR FACE IN THE MIRROR</string>
+    <string name="camera_subtext">Look directly at the camera. Make sure your entire face is visible.</string>
+    <string name="camera_warning">WARNING: Your fabulousness is about to be evaluated.</string>
+    <string name="camera_capture_cd">Capture Selfie</string>
+    <string name="camera_retake">RETAKE</string>
+    <string name="camera_continue">CONTINUE</string>
+    <string name="camera_permission_title">MIRROR CAMERA ACCESS NEEDED</string>
+    <string name="camera_permission_desc">To shine the vanity mirror spotlight on your face, please allow front-camera access. Your photo never leaves your phone!</string>
+    <string name="camera_permission_grant">ALLOW CAMERA</string>
+    <string name="camera_permission_settings">OPEN SETTINGS</string>
+    <string name="camera_fallback_demo">USE GLAM MIRROR AVATAR</string>
+
+    <string name="pose_label">Pose Check (Optional)</string>
+    <string name="pose_normal">Normal Selfie</string>
+    <string name="pose_tongue">Tongue Out 😛</string>
+    <string name="pose_peace">Peace Sign ✌️</string>
+
+    <string name="scan_msg_1">Initializing Bading Detection System...</string>
+    <string name="scan_msg_2">Scanning facial symmetry...</string>
+    <string name="scan_msg_3">Analyzing eye contact...</string>
+    <string name="scan_msg_4">Measuring fabulousness...</string>
+    <string name="scan_msg_5">Matching your face to 720 Million Gays Worldwide.</string>
+    <string name="scan_msg_6">Calculating your Bading Probability...</string>
+
+    <string name="result_high_title">🌈 SORRY BADING KA! 🌈</string>
+    <string name="result_high_sub1">THE AI HAS SPOKEN!</string>
+    <string name="result_high_sub2">Your fabulousness score is off the charts!</string>
+    <string name="result_high_celebration">🌈 WELCOME TO THE FABULOUS SIDE! 🌈</string>
+    <string name="result_high_celebration_sub">Certified Icon • Slay Energy Level: MAX!</string>
+
+    <string name="result_low_title">YOUR RESULTS ARE READY...</string>
+    <string name="result_low_sub">YOUR BRO CODE IS STILL INTACT!</string>
+    <string name="result_low_celebration">💪 CONGRATULATIONS BRO! 💪</string>
+    <string name="result_low_celebration_sub">YOU HAVE SURVIVED THE FABULOUSNESS TEST!</string>
+
+    <string name="action_next">NEXT</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_back_cd">Go back</string>
+    <string name="action_mute_cd">Mute background music</string>
+    <string name="action_unmute_cd">Play background music</string>
+</resources>
